@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body{
+    font-family: "Cairo", sans-serif;
+}
+
+.active{
+ background-color: white;
+ color:#1f6fe5 ;
+}
+@layer base {
+  button {
+    cursor: pointer;
+  }
+}
